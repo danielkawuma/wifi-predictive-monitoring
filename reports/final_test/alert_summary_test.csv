@@ -1,0 +1,15 @@
+,wise,operational,wise_link_quality
+conventional_notifications,15542.0,25834.0,16676.0
+consolidated_notifications,791.0,2590.0,358.0
+notification_reduction_%,94.9,90.0,97.9
+incidents,674.0,2243.0,315.0
+reference_episodes,718.0,2217.0,621.0
+episodes_detected_%,98.3,89.8,100.0
+episodes_missed,12.0,226.0,0.0
+median_delay_after_episode_start_min,0.0,0.0,0.0
+high_risk_episodes,462.0,1030.0,174.0
+median_lead_time_before_high_risk_min,1.0,0.0,3.0
+high_risk_episodes_ranked_High_%,100.0,100.0,100.0
+incidents_matching_an_episode_%,51.5,50.9,41.0
+risk_level_macro_F1_forecast,0.707,0.669,0.775
+risk_level_macro_F1_persistence,0.694,0.641,0.735

@@ -1,0 +1,22 @@
+# Raw archives are not redistributed (see README: Data)
+*.zip
+*.tar.gz
+
+# Generated data is rebuilt by the notebook.
+# Only the cleaned WiFi AP observations and their description are shared.
+data/*
+!data/operational/
+data/operational/*
+!data/operational/wifi_ap_observations.parquet
+!data/operational/manifest.json
+!data/operational/README.md
+
+# Trained models are rebuilt by the notebook.
+# Chronos-2 is downloaded from Hugging Face when M04 runs; M05 recreates the fine-tuned version.
+models/
+
+# Python, Jupyter and system files
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

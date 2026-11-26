@@ -1,0 +1,15 @@
+,wise,operational
+conventional_notifications,5759.0,32255.0
+consolidated_notifications,332.0,3111.0
+notification_reduction_%,94.2,90.4
+incidents,271.0,2663.0
+reference_episodes,287.0,2873.0
+episodes_detected_%,97.6,89.2
+episodes_missed,7.0,309.0
+median_delay_after_episode_start_min,0.0,0.0
+high_risk_episodes,202.0,1319.0
+median_lead_time_before_high_risk_min,1.0,0.0
+high_risk_episodes_ranked_High_%,100.0,100.0
+incidents_matching_an_episode_%,55.7,55.0
+risk_level_macro_F1_forecast,0.694,0.667
+risk_level_macro_F1_persistence,0.68,0.641

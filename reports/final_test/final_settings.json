@@ -1,0 +1,24 @@
+{
+  "wise_forecaster": "lstm_airtime",
+  "operational_forecaster": "boosting",
+  "threshold_percentiles": [
+    90,
+    98
+  ],
+  "wise_floors": [
+    0.2,
+    0.3
+  ],
+  "operational_floors": {
+    "users": [
+      5,
+      10
+    ],
+    "download_mbps": [
+      5,
+      20
+    ]
+  },
+  "wise_episode_min_minutes": 5,
+  "operational_episode_min_minutes": 15
+}

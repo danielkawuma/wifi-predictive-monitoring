@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Predictive WiFi Monitoring for Alert Fatigue Reduction through Incident Consolidation and Risk Prioritisation"
+type: software
+authors:
+  - given-names: Daniel
+    family-names: Kawuma
+    email: kawuma.daniel@students.mak.ac.ug
+    affiliation: Makerere University
+    orcid: "https://orcid.org/0009-0008-3334-1684"
+  - given-names: Orla Nerys
+    family-names: Asiimwe
+    affiliation: Makerere University
+    email: asiimwe.orlanerys@students.mak.ac.ug
+    orcid: "https://orcid.org/0009-0007-1825-6388"
+repository-code: "https://github.com/<your-username>/wifi-predictive-monitoring"
+license: MIT
+version: 1.0.0
+date-released: "2026-11-25"
+keywords:
+  - WiFi monitoring
+  - alert fatigue
+  - time-series forecasting
+  - incident consolidation
+  - machine learning
+abstract: >-
+  A machine learning approach to reducing WiFi alert fatigue. Per-access-point
+  load is forecast a few minutes ahead (Ridge, gradient boosting, LSTM and
+  Chronos-2), turned into normal, warning or high-risk levels with per-AP
+  thresholds, and repeated alerts are consolidated into ranked incidents.
+  Evaluated on the public WiSe residential WiFi dataset and on operational logs
+  from 224 public WiFi access points.

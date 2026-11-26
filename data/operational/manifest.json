@@ -1,0 +1,26 @@
+{
+  "saved_at_utc": "2026-11-21T15:43:58.681745+00:00",
+  "dataset_name": "WiFi AP observations",
+  "source": "AI-data-logs.zip / AP_data_1.csv",
+  "source_rows": 1917732,
+  "excluded_missing_keys": 1,
+  "duplicate_extra_rows_removed": 457011,
+  "output_rows": 1460720,
+  "distinct_aps": 224,
+  "observation_key": [
+    "ap_id",
+    "updated_at"
+  ],
+  "measurement_fields": [
+    "num_clients",
+    "active_uplink",
+    "upload_throughput",
+    "download_throughput"
+  ],
+  "timezone": "Africa/Kampala",
+  "notes": [
+    "AP_data_2 and ap_status verified as exact subsets of AP_data_1.",
+    "No year correction, resampling or gap filling applied.",
+    "Zero-client observations retained."
+  ]
+}

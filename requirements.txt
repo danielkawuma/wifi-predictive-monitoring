@@ -1,0 +1,11 @@
+# Python 3.10+ (tested on Google Colab with a T4 GPU)
+numpy
+pandas
+pyarrow
+scipy
+scikit-learn
+matplotlib
+joblib
+torch
+shap
+chronos-forecasting==2.3.2

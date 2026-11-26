@@ -1,0 +1,4 @@
+split,minute_rows,usable_minutes,rejected_minutes,share_with_device_data,share_with_retry_rate
+train,314204,314004,200,0.925,0.524
+validation,46257,46214,43,0.964,0.578
+test,110257,110191,66,0.956,0.586

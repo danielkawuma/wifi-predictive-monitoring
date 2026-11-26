@@ -1,0 +1,13 @@
+{
+  "features": [
+    "busy_fraction",
+    "receive_fraction",
+    "transmit_fraction"
+  ],
+  "history_minutes": 30,
+  "forecast_minutes": 5,
+  "window_step_minutes": 1,
+  "baseline_lookback_minutes": 5,
+  "target": "mean busy fraction over the next five minute summaries",
+  "test_evaluated": false
+}

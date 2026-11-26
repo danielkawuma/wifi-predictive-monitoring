@@ -1,0 +1,2 @@
+model,split,examples,APs,MAE,RMSE,mean_AP_MAE,MAE_percentage_points,RMSE_percentage_points
+recent_average_baseline,validation,44269,29,0.03331902250647545,0.05390822887420654,0.03327237814664841,3.331902250647545,5.390822887420654
